@@ -27,17 +27,17 @@ html {
 
 .question,
 .answer {
-  border: 1px solid rgba(255, 20, 147, 0.3);
+  border: 1px solid rgba(175, 75, 242, 0.3);
   border-radius: 0;
   padding: 20px;
   margin-bottom: 20px;
-  color: white;
-  box-shadow: 0 0 15px rgba(255, 20, 147, 0.2);
+  color: #F2F2F2;
+  box-shadow: 0 0 15px rgba(175, 75, 242, 0.2);
 }
 
 .q-text,
 .a-text {
-  color: white;
+  color: #F2F2F2;
 }
 
 
@@ -50,14 +50,14 @@ html {
   text-align: center;
   font-weight: 700;
   /* background-image: url("../assets/Images/timeline.svg") !important; */
-  background: linear-gradient(120deg, #ff1493 0%, #9d4edd 50%, #ff66cc 100%);
+  background: linear-gradient(120deg, #8F49F2 0%, #AF4BF2 50%, #CAA2F2 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-repeat: no-repeat;
   background-size: cover;
-  filter: drop-shadow(0 0 15px rgba(255, 20, 147, 0.5))
-          drop-shadow(0 0 30px rgba(255, 20, 147, 0.3));
+  filter: drop-shadow(0 0 15px rgba(175, 75, 242, 0.5))
+          drop-shadow(0 0 30px rgba(143, 73, 242, 0.3));
 }
 
 
@@ -72,23 +72,23 @@ html {
   background-color: rgba(45, 26, 61, 0.4);
   height: auto;
   display: flex;
-  border-left: solid 5px #ff1493;
+  border-left: solid 5px #AF4BF2;
   margin-bottom: 0 !important;
   padding-bottom: 0 !important;
-  box-shadow: 0 0 15px rgba(255, 20, 147, 0.3),
-              0 0 30px rgba(255, 20, 147, 0.2);
+  box-shadow: 0 0 15px rgba(175, 75, 242, 0.3),
+              0 0 30px rgba(143, 73, 242, 0.2);
 }
 
 .answer {
   background-color: rgba(45, 26, 61, 0.3);
-  color: #fff;
+  color: #F2F2F2;
   height: auto;
   display: flex;
-  border-left: solid 5px #ff1493;
+  border-left: solid 5px #AF4BF2;
   margin-bottom: 20px !important;
   padding-bottom: 20px !important;
-  box-shadow: 0 0 15px rgba(255, 20, 147, 0.3),
-              0 0 25px rgba(255, 20, 147, 0.1);
+  box-shadow: 0 0 15px rgba(175, 75, 242, 0.3),
+              0 0 25px rgba(143, 73, 242, 0.1);
 }
 
 .q-span {
@@ -97,15 +97,15 @@ html {
 }
 
 .q-text {
-  color: #ffffff;
+  color: #F2F2F2;
   font-size: 2.5vh;
   font-weight: bold;
 }
 
 .a-span {
   font-size: 5vh;
-  color: #ff1493;
-  text-shadow: 0 0 10px rgba(255, 20, 147, 0.5);
+  color: #AF4BF2;
+  text-shadow: 0 0 10px rgba(175, 75, 242, 0.5);
 }
 
 .a-text {
@@ -166,12 +166,12 @@ html {
     width: 100%;
     height: auto;
     border-style: none;
-    background: #ff1493;
-    color: #fffaf0;
+    background: #AF4BF2;
+    color: #F2F2F2;
     font-size: 20px;
     cursor: pointer;
     border-left: solid 5px var(--fc-blue);
-    box-shadow: 0 0 15px rgba(255, 20, 147, 0.3);
+    box-shadow: 0 0 15px rgba(175, 75, 242, 0.3);
   }
 
   #grow0,
@@ -182,8 +182,8 @@ html {
   #grow5,
   #grow6 {
     background-color: rgba(45, 26, 61, 0.8);
-    border-left: solid 5px #ff1493;
-    color: #e0f7ff;
+    border-left: solid 5px #AF4BF2;
+    color: #F2F2F2;
     font-weight: bold;
     font-size: 2.5vh;
     -moz-transition: height 0.5s;
@@ -193,7 +193,7 @@ html {
     transition: height 0.5s;
     height: 0;
     overflow-y: scroll;
-    box-shadow: 0 0 15px rgba(255, 20, 147, 0.2);
+    box-shadow: 0 0 15px rgba(175, 75, 242, 0.2);
     /* overflow: hidden; */
   }
 }
@@ -226,11 +226,11 @@ html {
 }
 
 .q-span {
-  color: #ff5e5e; /* Soft red */
+  color: #AD6AD9; /* Medium purple */
   font-weight: bold;
   transition: color 0.3s ease; /* Smooth transition on hover */
 }
 
 .q-span:hover {
-  color: #ff7f7f; /* Slightly lighter red on hover */
+  color: #CAA2F2; /* Light lavender purple on hover */
 }

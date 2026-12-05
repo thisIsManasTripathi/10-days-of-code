@@ -27,15 +27,15 @@
   text-align: center;
   font-weight: 700;
   /* background-image: url(../assets/Images/timeline.svg) !important; */
-  background: linear-gradient(90deg, #ff1493 0%, #9d4edd 50%, #ff66cc 100%);
+  background: linear-gradient(90deg, #8F49F2 0%, #AF4BF2 50%, #CAA2F2 100%);
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-repeat: no-repeat;
   background-size: cover;
-  filter: drop-shadow(0 0 20px rgba(255, 20, 147, 0.6))
-          drop-shadow(0 0 35px rgba(255, 20, 147, 0.4))
-          drop-shadow(0 0 50px rgba(255, 20, 147, 0.2));
+  filter: drop-shadow(0 0 20px rgba(175, 75, 242, 0.6))
+          drop-shadow(0 0 35px rgba(143, 73, 242, 0.4))
+          drop-shadow(0 0 50px rgba(202, 162, 242, 0.2));
 }
 
 
