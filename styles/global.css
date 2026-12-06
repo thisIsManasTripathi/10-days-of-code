@@ -1,18 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-
-* {
-  font-family: 'Inter', sans-serif !important;
-  color: #F2F2F2;
-}
-
 :root {
-  --ff: "Inter", sans-serif;
-  --fc-primary: #F2F2F2; /* Off-white for text */
+  --ff-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --ff-body: 'Inter', system-ui, sans-serif;
+  --ff-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --ff: var(--ff-body);
+  --fc-primary: #F2F2F2; /* Off-white for headings/emphasis */
+  --fc-body: #e9defa; /* Soft off-white for body text */
   --fc-blue: #AF4BF2; /* Vibrant purple for accents */
   --fc-gold: #8F49F2; /* Deep electric purple accent */
   --fc-yellow: #CAA2F2; /* Light lavender purple */
-  --fs-small: 1rem;
-  --fs-large: 3.9rem;
+  --fs-h1: clamp(2.5rem, 6vw, 4rem);
+  --fs-h2: clamp(1.75rem, 3.5vw, 2.5rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-large: var(--fs-h1);
+  --lh-body: 1.6;
+  --lh-heading: 1.1;
   --bg: #2d1a3d; /* Dark purple-black */
   --bg-dark: #1a0a1e; /* Very dark purple */
   --bg-grad: linear-gradient(
@@ -81,9 +84,20 @@ a:hover {
   box-sizing: border-box;
 }
 
+body {
+  font-family: var(--ff-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--fc-body);
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
 html {
   scroll-behavior: smooth;
-  font-family: var(--ff);
+  font-family: var(--ff-body);
 }
 
 .go-up-btn {
@@ -172,9 +186,11 @@ html {
 }
 
 .tdoctitle {
+  font-family: var(--ff-heading);
   font-size: 30px;
   font-style: normal;
   font-weight: 700;
+  letter-spacing: 0.04em;
   color: #AF4BF2;
   text-shadow: 0 0 10px rgba(175, 75, 242, 0.8),
                0 0 20px rgba(175, 75, 242, 0.5),
@@ -232,11 +248,13 @@ html {
 }
 
 .title a {
-  font-size: 1.5em;
+  font-family: var(--ff-heading);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
   float: left;
   display: flex;
   align-items: flex-end;
-  color: var(--text-color);
   text-align: center;
   padding: 0.5em 0.5em;
   color: #F2F2F2; /* Off-white text */
@@ -273,6 +291,7 @@ html {
 
 .title a:active {
   color: var(--fc-blue);
+  font-weight: 600;
   transform: scaleY(1);
 }
 
@@ -296,9 +315,12 @@ html {
 }
 
 .sidenav a {
+  font-family: var(--ff-heading);
+  font-weight: 500;
+  letter-spacing: 0.01em;
   padding: 8px 8px 8px 32px;
   text-decoration: none;
-  color: var(--text-color);
+  color: var(--fc-primary);
   font-size: 25px;
   z-index: 3001;
   display: block;

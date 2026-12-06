@@ -21,8 +21,12 @@
 .SponsorHeadDiv{
   display: flex;
 }
-.Sponsor {
-  font-size: 3.8rem;
+.Sponsor,
+.sponsor h1 {
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
+  letter-spacing: -0.02em;
+  line-height: var(--lh-heading);
   margin-top: 150px;
   text-align: center;
   font-weight: 700;

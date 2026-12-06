@@ -52,8 +52,10 @@
 
 }
 .list-item{
-  font-size: 1.2rem;
- 
+  font-family: var(--ff-body);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 .projectDetailsWrapper a {
   z-index: 30;
@@ -73,7 +75,8 @@
 }
 .landingSectionHeading {
   /* // TEN DAYS OF CODE */
-  color: #F2F2F2;
+  font-family: var(--ff-heading);
+  color: var(--fc-primary);
   font-size: 2em;
   font-weight: 700;
   line-height: 69.3px;
@@ -98,6 +101,8 @@
 }
 .landingSectionSubHeading {
   /* // Organised By GLUG,NIT Durgapur */
+  font-family: var(--ff-heading);
+  letter-spacing: -0.01em;
   line-height: 1.2;
   font-size: 40px;
   
@@ -135,20 +140,24 @@
   }
 }
 .landingSectionLeft p {
-  color: #FFF;
-  
-  font-size: 24px;
+  font-family: var(--ff-body);
+  color: var(--fc-body);
+  font-size: 1.125rem;
   font-style: normal;
   font-weight: 500;
-  line-height: normal;
+  line-height: var(--lh-body);
+  max-width: 65ch;
 }
 .landingSectionLeft img {
   width: 20em;
   height: auto;
 }
 .Activities {
-  font-size: 4rem;
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
   font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: var(--lh-heading);
   background: linear-gradient(90deg, #8F49F2 0%, #AF4BF2 50%, #CAA2F2 100%);
   background-clip: text;
   -webkit-background-clip: text;
@@ -193,11 +202,16 @@
   gap: 2em;
 }
 .list-itemday{
-  font-weight: 600;
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 }
 .list-item {
+  font-family: var(--ff-body);
+  font-weight: 400;
   list-style: none;
-  line-height: 1rem;
+  line-height: 1.5;
 }
 .listitem {
   width: 45%;
@@ -235,9 +249,9 @@
   );
 }
 .listitem-text {
-  font-size: 1.2rem;
-
-  font-weight: bold;
+  font-family: var(--ff-heading);
+  font-size: 1.1rem;
+  font-weight: 500;
 }
 .listitem-image {
   height: 2.4em;
@@ -272,8 +286,8 @@
 
   .listitem-text {
     font-size: 1rem;
-    font-weight: 600;
-    font-family: "Inter";
+    font-weight: 500;
+    font-family: var(--ff-heading);
   }
   .listitem-image {
     height: 2em;
@@ -281,8 +295,11 @@
 }
 }
 .projecttitle{
-  font-size: 4rem;
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
   font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: var(--lh-heading);
   background: linear-gradient(90deg, #8F49F2 0%, #AF4BF2 50%, #CAA2F2 100%);
   background-clip: text;
   -webkit-background-clip: text;
@@ -365,9 +382,10 @@
   -webkit-box-align: center;
   -ms-flex-align: center;
   align-items: center;
-  font-family: "Inter", monospace;
+  font-family: var(--ff-mono);
+  font-weight: 500;
   border: solid #AF4BF2 1px;
-  font-size: 18px;
+  font-size: 0.875rem;
   color: #F2F2F2;
   -webkit-transition: 500ms;
   transition: 500ms;
@@ -395,6 +413,9 @@ button:active {
   transition: 100ms;
 }
 .project-description {
+  font-family: var(--ff-body);
+  font-weight: 400;
+  line-height: var(--lh-body);
   width: 14em;
   height: 5em;
   text-align: center;
@@ -402,7 +423,7 @@ button:active {
   padding: 0.6em auto;
   background-color: #2d1a3d;
   text-align: center;
-  color: var(--fc-primary);
+  color: var(--fc-body);
   border-radius: 0 0 8px 8px;
   border-top: 1px solid rgba(175, 75, 242, 0.3);
 }
@@ -425,15 +446,18 @@ button:active {
   width: fit-content;
 }
 .knowMore button {
+  font-family: var(--ff-heading);
   background: var(--bg);
   background: var(--bg-grad);
   color: var(--fc-primary);
   border-radius: 5px;
-  font-size: 1.2em;
-  font-weight: bold;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   border-style: none;
-  width: 10em;
-  height: 2.8em;
+  width: 12em;
+  height: 3.1em;
   cursor: pointer;
   transition: all 200ms ease;
 }
@@ -484,8 +508,10 @@ button:active {
   padding: 15px 30px;
   text-align: center;
   scale: 1.1;
-  font-weight: bold;
-  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-family: var(--ff-heading);
+  font-size: 14px;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   transition: 0.5s;
   background-size: 200% auto;
@@ -783,8 +809,9 @@ div.marquee > a > img {
   }
 }
 .timelineDate span{
-  font-size: 1.6em;
-  font-weight: 600;
+  font-family: var(--ff-mono);
+  font-size: 1.4em;
+  font-weight: 500;
   
   background-image: linear-gradient(90deg, #8F49F2, #AD6AD9, #AF4BF2, #CAA2F2, #CAA2F2, #AD6AD9, #AF4BF2, #8F49F2);
   background-clip: text;
@@ -793,8 +820,11 @@ div.marquee > a > img {
 filter: drop-shadow(0 0 5px rgba(175, 75, 242, 0.3));
 }
 .timelinetitle{
-  font-size: 4rem;
+  font-family: var(--ff-heading);
+  font-size: var(--fs-h1);
   font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: var(--lh-heading);
   /* background-image: url("../assets/Images/timeline.svg")  !important; */
   background-image: linear-gradient(90deg, #8F49F2, #AD6AD9, #AF4BF2, #CAA2F2, #CAA2F2, #AD6AD9, #AF4BF2, #8F49F2);
   /* background: linear-gradient(30deg, #f9d751, #ffad53, #f7875f, #e5686b, #cc5075, #ae3f7a, #8e3479, #6c2d72);  */
@@ -1074,6 +1104,7 @@ font-size: 1em;
 
 
 .heading {
+  font-family: var(--ff-heading);
   font-size: 20px;
   text-transform: capitalize;
   font-weight: 700;
@@ -1106,15 +1137,16 @@ font-size: 1em;
 }
 
 .glass-button {
+  font-family: var(--ff-heading);
   display: inline-block;
   padding: 8px 28px;
   text-decoration: none;
   border-radius: 0.5rem;
   border: 2px solid rgba(175, 75, 242, 0.6);
   background: linear-gradient(135deg, rgba(143, 73, 242, 0.1) 0%, rgba(175, 75, 242, 0.15) 50%, rgba(202, 162, 242, 0.2) 100%);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 0.12em;
   cursor: pointer;
   text-transform: uppercase;
   box-shadow: 0 0 15px rgba(175, 75, 242, 0.3),
