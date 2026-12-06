@@ -93,6 +93,7 @@ body {
 
 button, input, textarea {
   font-family: inherit;
+  color: inherit;
 }
 
 html {

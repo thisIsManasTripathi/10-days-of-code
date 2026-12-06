@@ -1138,6 +1138,7 @@ font-size: 1em;
 
 .glass-button {
   font-family: var(--ff-heading);
+  color: var(--fc-primary);
   display: inline-block;
   padding: 8px 28px;
   text-decoration: none;
