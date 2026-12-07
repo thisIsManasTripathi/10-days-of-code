@@ -982,6 +982,94 @@ font-size: 1em;
     align-items: center;
   }
 }
+/* ===== Compact timeline (<= 1160px) =========
+   The curve + dot used to be a fixed-height image (452px) per day, so whenever the text
+   was taller or shorter than the image the line broke or left gaps. It is now drawn with
+   CSS and always stretches to the full height of its day. */
+@media screen and (max-width: 1160px) {
+  /* single-column timeline layout (same as the old <=800px one, now from 1160px) */
+  .timelinestart,
+  .timelineend {
+    display: none;
+  }
+  .timelinemobile {
+    display: block;
+    margin-left: -10px;
+    margin-bottom: -3px;
+  }
+  .timelinebottommobile {
+    display: block;
+    margin-left: -9px;
+    margin-top: -2px;
+  }
+  .timelinem {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .timeline-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    position: relative;
+    min-height: 300px;
+  }
+  .timeline-svgdiv {
+    display: none;
+  }
+  .timelineDate {
+    font-size: 1em;
+  }
+  .timeline-svgdivm {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 58px;
+    pointer-events: none;
+  }
+  .timeline-svgdivm img {
+    display: none;
+  }
+  /* the stretchy S-curve */
+  .timeline-svgdivm::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 58 452' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%239d4edd'/%3E%3Cstop offset='1' stop-color='%23d4b0ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M2 0V31.2C2 56.8 11.6 81.4 29 100.3C46.4 119.1 56 143.7 56 169.3V280.9C56 306.7 46.4 331.7 29 350.8C11.6 370 2 395 2 420.8V452' fill='none' stroke='url(%23g)' stroke-width='2.8' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat;
+    background-size: 100% 100%;
+    filter: drop-shadow(0 0 4px rgba(173, 106, 217, 0.55));
+  }
+  /* the glowing dot, always in the middle of the day */
+  .timeline-svgdivm::after {
+    content: "";
+    position: absolute;
+    left: 56px;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: #000;
+    border: 3px solid #fff;
+    box-shadow: 0 0 14px 6px rgba(157, 78, 221, 0.55);
+  }
+  .timelinem {
+    justify-content: center;
+    padding: 2rem 0 2rem 78px;
+    min-width: 0;
+  }
+  /* keep "DAY n : Dec 15, 2026" on one line; the size scales with the screen width
+     (21 monospace characters must fit in 80vw minus the 78px curve column) */
+  .timelineDate {
+    margin-bottom: 0.5rem;
+  }
+  .timelineDate span {
+    white-space: nowrap;
+    font-size: clamp(0.8rem, calc((80vw - 78px) / 13.5), 1.4rem);
+  }
+}
 @media screen and (max-width: 500px) {
   #landingSection{
     width: 100%;
@@ -1025,10 +1113,7 @@ font-size: 1em;
   .date-wrapper {
     font-size: 1.5rem;
   }
-  .timelineDate span{
-    font-size: 1.2em !important;
-
-  }
+  /* .timelineDate span font-size is now fluid, see the mobile timeline block above */
   .listitem {
     font-size: .8em;
     
@@ -1052,10 +1137,7 @@ font-size: 1em;
   .timeline-heading {
     font-size: 1rem;
   }
-  .timelineDate span{
-    font-size: 1em !important;
-
-  }
+  /* .timelineDate span font-size is now fluid, see the mobile timeline block above */
 }
 
 
@@ -1176,4 +1258,3 @@ font-size: 1em;
   transform: scale(1.05);
   animation: none;
 }
-
