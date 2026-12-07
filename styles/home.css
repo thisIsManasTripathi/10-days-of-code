@@ -1142,7 +1142,7 @@ font-size: 1em;
   display: inline-block;
   padding: 8px 28px;
   text-decoration: none;
-  border-radius: 0.5rem;
+  border-radius: 0.75rem;
   border: 2px solid rgba(175, 75, 242, 0.6);
   background: linear-gradient(135deg, rgba(143, 73, 242, 0.1) 0%, rgba(175, 75, 242, 0.15) 50%, rgba(202, 162, 242, 0.2) 100%);
   font-size: 14px;
